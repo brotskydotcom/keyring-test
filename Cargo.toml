@@ -1,0 +1,8 @@
+[package]
+name = "keyring-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+keyring = { version = "4.0.0-rc.1" }
+zeroize = "1.8.1"
